@@ -5,10 +5,11 @@
         <meta charset = 'UTF-8'>
         <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
         <!--link style sheet and bootstrap here-->
-
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+        
         <link rel = "stylesheet" href = "stylesheet.css">
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        
 
         <title> My portfolio </title>
     </head>
@@ -16,7 +17,7 @@
     <body>
 
         <!--navigation barr-->
-        <nav class="navbar navbar-expand-sm bg-body-tertiary">
+      <!--  <nav class="navbar navbar-expand-sm bg-body-tertiary">
   <div class="container-fluid">
     <a class="navbar-brand" href="index.html">HomePage</a>
 
@@ -46,11 +47,110 @@
       </div>
     </div>
   </div>
+</nav> -->
+
+
+<nav class="nav">
+  <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+  <a class="nav-link" href="certifications.html">Certifications</a>
+  <a class="nav-link" href="SchoolProgress.html">Progress</a>
+  <a class="nav-link" href="aboutme.html">About Me</a>
+  <a class="nav-link" href="pomodoro.html">Study Timer</a>
+  <a class="nav-link" href="ConnectWithMe.html">Connect</a>
 </nav>
 
+
         <header>
-            <h1>Home page</h1>
+            
         </header>
+
+
+        <div>
+        <!--  <div id="carouselEndsLoop" class="carousel slide" data-bs-ends="loop">
+  <div class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Loop</h5>
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselEndsLoop" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselEndsLoop" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="CarouselImage Bunny.jpeg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Pink background.jpeg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="soft pastel greeting card _ Lotus template sacred.jpeg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+  </div>
+</div> -->
+        </div>
+
+
+
+
+        <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleRide" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#carouselExampleRide" data-bs-slide-to="1"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="Pink background.jpeg" class="d-block w-100 carousel-img" alt="background 1">
+        </div>
+        <div class="carousel-item">
+            <img src="soft pastel greeting card _ Lotus template sacred.jpeg" class="d-block w-100 carousel-img" alt="background 2  ">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+
+
+
+
+
+
+  <div class="d-flow-root">
+  <img src="CarouselImage Bunny.jpeg" class="md:col-6 md:float-end mb-3 md:ms-3" alt="PFP">
+
+  <p>
+    A paragraph of placeholder text. We’re using it here to show the use of the d-flow-root utility. We’re adding quite a few meaningless phrases here to demonstrate how the columns interact here with the floated image.
+  </p>
+
+  <p>
+    As you can see the paragraphs gracefully wrap around the floated image. Now imagine how this would look with some actual content in here, rather than just this boring placeholder text that goes on and on, but actually conveys no tangible information at. It simply takes up space and should not really be read.
+  </p>
+
+  <p>
+    And yet, here you are, still persevering in reading this placeholder text, hoping for some more insights, or some hidden easter egg of content. A joke, perhaps. Unfortunately, there’s none of that here.
+  </p>
+</div>
 
         <!--footerr-->
         <footer>
