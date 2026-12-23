@@ -14,3 +14,51 @@
     color: #5a2d3a;
     font-weight: bold;
 }
+
+
+
+<!--Timer-->
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    background:#f7c5d0;
+    flex-direction: column;
+    margin:0;
+}
+
+.main{
+    background:#5a2d3a;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 10px 20px;
+    transition:cubic-bezier(0.39, 0.575, 0.565, 1);
+    width:500px;
+    height: 400px;
+    text-align: center;
+}
+
+.control-buttons {
+    margin-top:75 px;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+.control-buttons button {
+    background-color:#e3baca;
+    color:lightpink;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    transition:background 0.3s ease;
+}
+
+.control-buttons button:hover {
+    background-color:#d4a6b0;
+    transition: background-color 0.3s ease;
+}

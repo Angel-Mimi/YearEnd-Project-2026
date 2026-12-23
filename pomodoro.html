@@ -6,9 +6,10 @@
         <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
         <!--link style sheet here -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+         <link rel = "stylesheet" href = "stylesheet.css">
         <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-        
-        <link rel = "stylesheet" href = "stylesheet.css">
+        <script src="script.js"></script>
+       
         
         <title> Study Timer </title>
     </head>
@@ -64,6 +65,31 @@
         <header>
             <h1>Lock Inn!</h1>
         </header>
+
+<h1>Pomodoro Timer</h1>
+<h1 style=color:#FFB6C1> Pomodoro Timer </h1>
+<div class="position-fixed top-0 end-0 p-4 toast-wrapper"></div>
+<div id=" bg-wrapper" data-theme-type"video" style ="--opac: 0.5"></div>
+<video id="bg-video" loop autoplay poster="YTSave.to_YouTube_Media_o4qjk8_5gmU_Loop-Background-Live-Wallpaper-Chilling-Cat-No-Sound_001_1080p.mp4" src="YTSave.to_YouTube_Media_o4qjk8_5gmU_Loop-Background-Live-Wallpaper-Chilling-Cat-No-Sound_001_1080p.mp4"
+
+<div class = "main">
+  <div class = "timer-circle"
+  id = "timer"> 15:00
+ </div>
+<div class = "control-buttons">
+  <button onclick = "togglePauseResume()">
+    Pause
+  </button>
+  <button onclick = "restartTimer()">
+    Restart
+  </button>
+  <button onclick = "chooseTime()">
+    Choose Time
+  </button>
+  
+</div>
+
+
 
         <!--footer-->
         <footer>
