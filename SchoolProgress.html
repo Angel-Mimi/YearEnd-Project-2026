@@ -1,205 +1,188 @@
-<!DOCTYPE html
-<html lang="eng">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-    <Meta Charset = UTF-8>
-    <meta name = "viewport" content = "width + device-with, initial-scale = 1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!--style sheets and bootstrap here -->
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-         <link rel = "stylesheet" href = "stylesheet.css">
-        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-        <script src="script.js"></script>
-    <title> School Progress </title>
+  <!-- style sheets and bootstrap here -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+  <title>School Progress</title>
+
+  <!-- Styles for this page only. None of them target the navbar. -->
+  <style>
+    /* Fills at least one screen, so the footer starts below it */
+    .progress-page {
+      min-height: 100vh;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 16px 48px;
+    }
+    .intro { text-align: center; padding: 16px 0; }
+    .divider {
+      border: 0;
+      border-top: 2px solid currentColor;
+      opacity: 0.25;
+      margin: 8px 0 32px;
+    }
+
+    /* 2 columns x 4 rows, all the same size */
+    .sem-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      gap: 24px;
+    }
+    .sem-grid .card {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+    }
+    .sem-grid .card-img-top {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .sem-grid .card-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .sem-grid .card-body a { margin-top: auto; }  /* lines the buttons up */
+
+    /* Keeps the footer in the normal flow (not stuck to the screen) */
+    body > footer { position: static !important; text-align: center; }
+
+    /* One column on phones so the cards aren't squashed */
+    @media (max-width: 560px) {
+      .sem-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 
 <body>
-    
-    <!--navigation bar-->
 
+  <!--navigation bar-->
+  <nav class="nav">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="certifications.html">Certifications</a>
+    <a class="nav-link active" aria-current="page" href="SchoolProgress.html">Progress</a>
+    <a class="nav-link" href="aboutme.html">About Me</a>
+    <a class="nav-link" href="pomodoro.html">Study Timer</a>
+    <a class="nav-link" href="ConnectWithMe.html">Connect</a>
+  </nav>
 
-  <!-- <nav class="navbar navbar-expand-sm bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">HomePage</a>
+  <header>
+    <h1>School Progress</h1>
+  </header>
 
-    <button class="navbar-toggler" type="button"
-            data-bs-toggle="offcanvas" data-bs-target="#navbarNavAltMarkup" 
-            aria-controls="navbarNavAltMarkup" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+  <main class="progress-page">
 
-    <div class="offcanvas offcanvas-end" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
-      <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="navbarNavAltMarkupLabel">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      <div class="offcanvas-body">
-        <div class="navbar-nav">
-          
-          <a class="nav-link" href="certifications.html">Certifications and skills</a>
-          <a class="nav-link active" aria-current="page" href="SchoolProgress.html">SchoolProgress</a>
-          <a class="nav-link" href="aboutme.html">About Me</a>
-          <a class="nav-link" href="pomodoro.html">Study Timer</a>
-          <a class="nav-link" href="ConnectWithMe.html">Connect with me</a>
-          
+    <section class="intro">
+      <p>Here lies all my past projects, files and materials for all the studies I've done throughout my academic journey.</p>
+    </section>
 
-        
+    <hr class="divider">
+
+    <section class="sem-grid">
+
+      <!-- Year 1 Semester 1 -->
+      <div class="card">
+        <img src="Floral macOS folder icon — free download.jpeg" class="card-img-top" alt="Year 1 Semester 1 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 1 Semester 1</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/16fUFIcTYE-f_Npf60t838el0fCHsNZ5Q?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
         </div>
       </div>
-    </div>
-  </div>
-</nav> -->
 
-<nav class="nav">
-  <a class="nav-link" href="index.html">Home</a>
-  <a class="nav-link" href="certifications.html">Certifications</a>
-  <a class="nav-link active" aria-current="page" href="SchoolProgress.html">Progress</a>
-  <a class="nav-link" href="aboutme.html">About Me</a>
-  <a class="nav-link" href="pomodoro.html">Study Timer</a>
-  <a class="nav-link" href="ConnectWithMe.html">Connect</a>
-</nav>
+      <!-- Year 1 Semester 2 -->
+      <div class="card">
+        <img src="Blue Jacquard Mac Folder Icon _ Luxury Desktop Aesthetic.jpeg" class="card-img-top" alt="Year 1 Semester 2 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 1 Semester 2</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/16fUFIcTYE-f_Npf60t838el0fCHsNZ5Q?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
+      <!-- Year 2 Semester 1 -->
+      <div class="card">
+        <img src="430797520629237679.jpeg" class="card-img-top" alt="Year 2 Semester 1 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 2 Semester 1</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/1_Ssxt16cLKIIFvqg9c0LUTFFc5EZmMML?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
-    <header>
-        <h1>School Progress </h1>
-    </header>
+      <!-- Year 2 Semester 2 -->
+      <div class="card">
+        <img src="dreamgirl ✴︎.jpeg" class="card-img-top" alt="Year 2 Semester 2 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 2 Semester 2</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/1IkUVqfk86sOjTMKmctj2NLZADxuebKjU?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
+      <!-- Year 3 Semester 1 -->
+      <div class="card">
+        <img src="Laptop Folder.jpeg" class="card-img-top" alt="Year 3 Semester 1 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 3 Semester 1</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/15B8uYFdINDDBWNeKcnLsl7ZxI4c6-Az1?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
+      <!-- Year 3 Semester 2 -->
+      <div class="card">
+        <img src="Floral macOS folder icon — free download.jpeg" class="card-img-top" alt="Year 3 Semester 2 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 3 Semester 2</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/1GD7Jn9z8tJuqbLE4JuS078y6oT8RsR3E?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
-<style>
-  .semester-cards {
-    max-width: 900px;}
-  .semester-cards .card-img-top {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;  
-  }
-</style>
-<!-- Yr 1 Sem 1-->
-    <div class="col">
-      <div class = "card h-100">
-       <img src="Cute Kitty Folder Icons! (1).jpeg" class="card-img-top" alt="yr1 sem 1">
+      <!-- Year 4 Semester 1 -->
+      <div class="card">
+        <img src="desktop folder for ios.jpeg" class="card-img-top" alt="Year 4 Semester 1 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 4 Semester 1</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/1HbKsCPcSgPAa0EUQeAcf9-XTkbosaPao?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
-   <div class="card-body">
-     <h5 class="card-title">Year 1 Semester 1</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/16fUFIcTYE-f_Npf60t838el0fCHsNZ5Q?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
+      <!-- Year 4 Semester 2 -->
+      <div class="card">
+        <img src="Mac folders icon 🎀🐾 for free on the link below_ Иконки для папок png 2740.jpeg" class="card-img-top" alt="Year 4 Semester 2 folder">
+        <div class="card-body">
+          <h5 class="card-title">Year 4 Semester 2</h5>
+          <p class="card-text">My previous assignments and material I've learned in this semester</p>
+          <a href="https://drive.google.com/drive/folders/1ddSG7iJ6JPLfehi6BnpKEBd-hJrKtMPM?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
+        </div>
+      </div>
 
+    </section>
+  </main>
 
-<!--Yr 1 Sem 2-->
-<div class="col">
-  <div class="card h-100">
-  <img src="Cute Kitty Folder Icons! (2).jpeg" class="card-img-top" alt="yr1 sem 2">
-
-  <div class="card-body">
-    <h5 class="card-title"> Year 1 Semester 2 </h5>
-    <p class="card-text">Previous assigmnents and learning material from this semester</p>
-    <a href="https://drive.google.com/drive/folders/16fUFIcTYE-f_Npf60t838el0fCHsNZ5Q?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-  </div>
-
-
-  <!--Yr 2 Sem 1-->
-<div class="col">
-      <div class = "card h-100">
-       <img src="Cute Kitty Folder Icons! (1).jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 2 Semester 1</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/1_Ssxt16cLKIIFvqg9c0LUTFFc5EZmMML?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-  <!--Yr 2 Sem 2-->
-  <div class="col">
-      <div class = "card h-100">
-       <img src="Cute Kitty Folder Icons! (1).jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 2 Semester 2</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/1IkUVqfk86sOjTMKmctj2NLZADxuebKjU?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-
-  <!--Yr 3 Sem 1-->
-  <div class="col">
-      <div class = "card h-100">
-       <img src="Cute Kitty Folder Icons! (1).jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 3 Semester 1</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="dreamgirl ✴︎.jpeg" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-  <!--Yr 3 Sem 2-->
-  <div class="col">
-      <div class = "card h-100">
-       <img src="Floral macOS folder icon — free download.jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 3 Semester 2</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/1GD7Jn9z8tJuqbLE4JuS078y6oT8RsR3E?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-
-  <!--Yr 4 Sem 1-->
-  <div class="col">
-      <div class = "card h-100">
-       <img src="desktop folder for ios.jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 4 Semester 1</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/1HbKsCPcSgPAa0EUQeAcf9-XTkbosaPao?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-  <!--Yr 4 Sem 2-->
-<div class="col">
-      <div class = "card h-100">
-       <img src="Mac folders icon 🎀🐾 for free on the link below_ Иконки для папок png 2740.jpeg" class="card-img-top" alt="yr1 sem 1">
-
-   <div class="card-body">
-     <h5 class="card-title">Year 4 Semester 2</h5>
-     <p class="card-text">My previous assignments and material I've learned in this semester</p>
-     <a href="https://drive.google.com/drive/folders/1ddSG7iJ6JPLfehi6BnpKEBd-hJrKtMPM?usp=drive_link" class="btn-solid theme-primary">Access Files</a>
-     </div>
-  </div>
-</div>
-
-
-
-
-  </div>
-</div>
-
-
-
-
-
-    <!--footer-->
-    <footer>
-            <p class="footer-text"> &copy;Angel M. Mayila 2026</p>
-    </footer>
+  <!--footer-->
+  <footer>
+    <p class="footer-text">&copy;Angel M. Mayila 2026</p>
+  </footer>
 </body>
 
 </html>
