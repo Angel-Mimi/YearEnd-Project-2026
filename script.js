@@ -3,14 +3,12 @@ let studyMinutes = 50;
 let minutes = studyMinutes;
 let seconds = 0;
 
-
 function showTime() {
     document.getElementById("timer").textContent = formatTime(minutes, seconds);
 }
 
-
-function formatTime(minutes, seconds) {
-    return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+function formatTime(mins, secs) {
+    return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
 }
 
 function setButton(label) {
@@ -18,17 +16,23 @@ function setButton(label) {
 }
 
 function stopTimer() {
-    clearInterval(timer);                  
-    timer = null;   
+    clearInterval(timer);
+    timer = null;
 }
 
 function updateTimer() {
+    if (minutes === 0 && seconds === 0) {
+        stopTimer();
+        return;
+    }
+
     if (seconds > 0) {
         seconds--;
-    } else {
+    } else if (minutes > 0) {
         seconds = 59;
         minutes--;
     }
+
     showTime();
 
     if (minutes === 0 && seconds === 0) {
@@ -39,17 +43,17 @@ function updateTimer() {
 }
 
 function togglePauseResume() {
-    if (minutes === 0 && seconds === 0) return;   // finished: use Restart
-  if (timer === null) {
-    timer = setInterval(updateTimer, 1000);
-    setButton("Pause");
-  } else {
-    stopTimer();
-    setButton("Resume");
-  }
+    if (minutes === 0 && seconds === 0) return; // finished: use Restart
+    if (timer === null) {
+        timer = setInterval(updateTimer, 1000);
+        setButton("Pause");
+    } else {
+        stopTimer();
+        setButton("Resume");
+    }
 }
 
-function resetTimer() {
+function restartTimer() {
     stopTimer();
     minutes = studyMinutes;
     seconds = 0;
@@ -59,8 +63,8 @@ function resetTimer() {
 
 function chooseTime() {
     const newTime = prompt("New study cycle [mins]:");
-    if (newTime === null) return;             // Cancel was pressed
-    const value = Number(newTime);
+    if (newTime === null) return; // Cancel was pressed
+    const value = Number(newTime.trim());
     if (Number.isInteger(value) && value > 0) {
         studyMinutes = value;
         restartTimer();

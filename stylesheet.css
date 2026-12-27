@@ -1,21 +1,27 @@
 
 
 
-
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
 
 footer {
     background: linear-gradient(90deg, #fde8f0, #e6e6fa, #e4f0fb);
     border-top: 2px solid #f7c5d0;
     text-align: center;
     padding: 10px 10px 6px;
+    margin-top: auto;
+    width: 100%;
+    position: relative;
+    z-index: 1;
 }
 .footer-text { font-size: 0.78rem; color: #9d6b74; margin: 2px 0 0; }
 
 .nav .nav-link.active { font-weight: bold; }
 
-<!--Timer-->
+/* Timer */
 body.timer-page {
-    isolation: isolate;  /* stops the page colour hiding the video */
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -23,28 +29,35 @@ body.timer-page {
     background: #f7c5d0;
     font-family: 'Lucida Sans', 'Lucida Grande', Verdana, sans-serif;
 }
-.timer-page .nav { justify-content: center; background: #fde8f0; }
+.timer-page .nav {
+    justify-content: center;
+    background: #fde8f0;
+    position: relative;
+    z-index: 1;
+}
 .timer-page .nav-link { color: #5a2d3a; }
 
-<!--Space between nav and footer-->
+/* Space between nav and footer */
 .stage {
     flex: 1;
     position: relative;
     display: grid;
     place-items: center;
     min-height: 380px;
+    padding: 24px 16px;
 }
 #bg-video {
-    position: fixed;     /* pinned to the window itself */
-    top: 0;
-    left: 0;
+    position: fixed;
+    inset: 0;
     width: 100vw;
     height: 100vh;
-    object-fit: cover;   /* fill without stretching */
-    z-index: -1;         /* behind nav, timer and footer */
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
 }
 .main {
-    position: relative;  /* keeps the card above the video */
+    position: relative;
+    z-index: 1;
     width: min(500px, 90%);
     padding: 20px;
     border-radius: 15px;
@@ -70,3 +83,5 @@ body.timer-page {
     cursor: pointer;
 }
 .control-buttons button:hover { background: #ffd9e2; }
+
+<!-- Schoolprogressfiles -->
