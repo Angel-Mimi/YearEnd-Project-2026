@@ -6,6 +6,31 @@ html, body {
     min-height: 100%;
 }
 
+.progress-page {
+    min-height: 100vh;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+}
+
+.intro{ text-align: center; padding: 16px 0; }
+
+.divider {
+    border: 0;
+    border-top: 2px solid currentColor;
+    opacity: 0.25;
+    margin: 8px 0 32px;
+
+    }
+
+body > footer { position: static !important; text-align: center; } 
+
+
+body {
+    background: #eee3e9 !important; color: #3b2b36; }
+
+body > .nav { color-scheme: dark; background: #090a0c; }
+header, .progress-page, body > footer {color-scheme: light; color: #3b2b36; background: transparent !important; }
 footer {
     background: linear-gradient(90deg, #fde8f0, #e6e6fa, #e4f0fb);
     border-top: 2px solid #f7c5d0;
@@ -84,4 +109,3 @@ body.timer-page {
 }
 .control-buttons button:hover { background: #ffd9e2; }
 
-<!-- Schoolprogressfiles -->
