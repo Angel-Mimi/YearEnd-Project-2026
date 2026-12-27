@@ -1,64 +1,72 @@
-.footer {
+
+
+
+
+
+footer {
     background: linear-gradient(90deg, #fde8f0, #e6e6fa, #e4f0fb);
-    color: #5a2d3a;
     border-top: 2px solid #f7c5d0;
     text-align: center;
     padding: 10px 10px 6px;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-    z-index: 1000;
 }
 .footer-text { font-size: 0.78rem; color: #9d6b74; margin: 2px 0 0; }
-.navbar .nav-link.active {
-    color: #5a2d3a;
-    font-weight: bold;
-}
 
-
+.nav .nav-link.active { font-weight: bold; }
 
 <!--Timer-->
-body {
+body.timer-page {
+    isolation: isolate;  /* stops the page colour hiding the video */
     display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    min-height: 100vh;
-    background:#f7c5d0;
     flex-direction: column;
-    margin:0;
+    min-height: 100vh;
+    margin: 0;
+    background: #f7c5d0;
+    font-family: 'Lucida Sans', 'Lucida Grande', Verdana, sans-serif;
 }
+.timer-page .nav { justify-content: center; background: #fde8f0; }
+.timer-page .nav-link { color: #5a2d3a; }
 
-.main{
-    background:#5a2d3a;
+<!--Space between nav and footer-->
+.stage {
+    flex: 1;
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 380px;
+}
+#bg-video {
+    position: fixed;     /* pinned to the window itself */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;   /* fill without stretching */
+    z-index: -1;         /* behind nav, timer and footer */
+}
+.main {
+    position: relative;  /* keeps the card above the video */
+    width: min(500px, 90%);
+    padding: 20px;
     border-radius: 15px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    padding: 10px 20px;
-    transition:cubic-bezier(0.39, 0.575, 0.565, 1);
-    width:500px;
-    height: 400px;
+    background: rgba(90, 45, 58, 0.85);
+    color: #fff;
     text-align: center;
 }
-
+.main h1 { color: #ffb6c1; }
+.timer-circle { font-size: 5rem; }
 .control-buttons {
-    margin-top:75 px;
-    display:flex;
+    display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
+    gap: 8px;
+    margin-top: 20px;
 }
-
 .control-buttons button {
-    background-color:#e3baca;
-    color:lightpink;
-    border:none;
-    padding:10px 20px;
-    border-radius:5px;
-    cursor:pointer;
-    font-size:16px;
-    transition:background 0.3s ease;
+    background: #e3baca;
+    color: #3d1a26;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
 }
-
-.control-buttons button:hover {
-    background-color:#d4a6b0;
-    transition: background-color 0.3s ease;
-}
+.control-buttons button:hover { background: #ffd9e2; }
