@@ -58,7 +58,7 @@
       align-items: center;
       text-align: center;
     }
-    .sem-grid .card-body a { margin-top: auto; }  /* lines the buttons up */
+    .sem-grid .card-body a { margin-top: auto; align-self: center; }  /* lines up and centres the buttons */
 
     /* Keeps the footer in the normal flow (not stuck to the screen) */
     body > footer { position: static !important; text-align: center; }
@@ -67,6 +67,17 @@
     @media (max-width: 560px) {
       .sem-grid { grid-template-columns: 1fr; }
     }
+
+    /* Soft blush theme for this page. The navbar stays dark like the other pages. */
+    body { background: #eee3e9 !important; color: #3b2b36; }
+    body > .nav { color-scheme: dark; background: #090a0c; }
+    header, .progress-page, body > footer { color-scheme: light; color: #3b2b36; background: transparent !important; }
+    header h1 { text-align: center; padding: 24px 16px 0; color: #5c2e48; }
+    .sem-grid .card { background: #faf6f8; border: 1px solid #dcc8d3; border-radius: 16px; }
+    .sem-grid .card-title { color: #5c2e48; }
+    .sem-grid .card-text { color: #5f4b58; }
+    .sem-grid .card-body a { background: #8a4567; border-color: #8a4567; color: #fff; }
+    .sem-grid .card-body a:hover { background: #6f3552; }
   </style>
 </head>
 

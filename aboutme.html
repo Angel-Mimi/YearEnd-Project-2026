@@ -1,88 +1,44 @@
 <!DOCTYPE html>
-<html lang = "eng">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Timer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <script src="script.js" defer></script>
+</head>
 
-    <head>
-        <meta charset = "UTF-8">
-        <meta name = "viewport" content = "width + device-with, initial-scale = 1.0">
+<body class="timer-page">
 
-        <!--link style sheet here -->
-         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-         <link rel = "stylesheet" href = "stylesheet.css">
-        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-        <script src="script.js"></script>
-        <title> About me </title>
-    </head>
-    <body>
+  <nav class="nav">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="certifications.html">Certifications</a>
+    <a class="nav-link" href="SchoolProgress.html">Progress</a>
+    <a class="nav-link" href="aboutme.html">About Me</a>
+    <a class="nav-link active" aria-current="page" href="pomodoro.html">Study Timer</a>
+    <a class="nav-link" href="ConnectWithMe.html">Connect</a>
+  </nav>
 
-<!--navigation bar-->
+  <main class="stage">
+    <video id="bg-video" autoplay muted loop playsinline
+      src="YTSave.to_YouTube_Media_o4qjk8_5gmU_Loop-Background-Live-Wallpaper-Chilling-Cat-No-Sound_001_1080p.mp4"></video>
 
-
-<!--<nav class="navbar navbar-expand-sm bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">HomePage</a>
-
-    <button class="navbar-toggler" type="button"
-            data-bs-toggle="offcanvas" data-bs-target="#navbarNavAltMarkup" 
-            aria-controls="navbarNavAltMarkup" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="offcanvas offcanvas-end" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
-      <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="navbarNavAltMarkupLabel">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      <div class="offcanvas-body">
-        <div class="navbar-nav">
-          
-          <a class="nav-link" href="certifications.html">Certifications and skills</a>
-          <a class="nav-link" href="SchoolProgress.html">SchoolProgress</a>
-          <a class="nav-link active" aria-current="page" href="aboutme.html">About Me</a>
-          <a class="nav-link" href="pomodoro.html">Study Timer</a>
-          <a class="nav-link" href="ConnectWithMe.html">Connect with me</a>
-          
-
-        
-        </div>
+    <div class="main">
+      <h1>Lock Inn!</h1>
+      <div class="timer-circle" id="timer">50:00</div>
+      <div class="control-buttons">
+        <button id="pause-btn" type="button" onclick="togglePauseResume()">Start</button>
+        <button type="button" onclick="restartTimer()">Restart</button>
+        <button type="button" onclick="chooseTime()">Choose Time</button>
       </div>
     </div>
-  </div>
-</nav>-->
+  </main>
 
-<nav class="nav">
-  <a class="nav-link" href="index.html">Home</a>
-  <a class="nav-link" href="certifications.html">Certifications</a>
-  <a class="nav-link" href="SchoolProgress.html">Progress</a>
-  <a class="nav-link active" aria-current="page" href="aboutme.html">About Me</a>
-  <a class="nav-link" href="pomodoro.html">Study Timer</a>
-  <a class="nav-link" href="ConnectWithMe.html">Connect</a>
-</nav>
+  <footer>
+    <p class="footer-text">&copy; Angel M. Mayila 2026</p>
+  </footer>
 
-
-
-
-<header>
-    <h1> About Me </h1>
-</header>
-
-
-<div class="card card-row" style="max-width: 540px;">
-  <div class="card-body">
-    <h4 class="card-title">Hi there </h4>
-    <p class="card-text">My Name is Angel M. Mayila. A 20 year old, aspiring Data Engineer, currently in my second year of University. I'm currently studying Bsc (Hons) Business Intelligence and Data Analytics at Botswana School of Business Sciences. Yeahhhhh nehhhhhhh ojfvojsmv, oev oork klplemfkpe.  </p>
-    <p class="card-text"><small class="fg-2"></small></p>
-  </div>
-  <img src="About me pic.jpg" class="card-img-end" alt="mee">
-</div>
-
-
-
-<!--footer-->
-
-    <footer>
-            <p class="footer-text"> &copy;Angel M. Mayila 2026</p>
-    </footer> </footer>
-
-    </body>
-
+</body>
 </html>
